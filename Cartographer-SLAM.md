@@ -27,6 +27,17 @@ Building cartographer_rviz ensures building cartographer_ros_msgs, cartographer,
 
 ## <a name="Running"></a> Running 3D SLAM
 We provide launch and config files in the frontier_exploration_3d.
+Before you launch SLAM, set appropriate frames in the .lua file: map_frame, tracking_frame, published_frame and odom_frame and set an appropriate .urdf.xacro file in robot_state_publisher.launch. Then run:
+
+```sh
+roslaunch frontier_exploration_3d 3D_cartographer.launch
+```
 
 ## <a name="Visualization"></a> Visualization
-Each waypoint is n-DOF and the type is [trajectory\_msgs/JointTrajectoryPoint](http://docs.ros.org/melodic/api/trajectory_msgs/html/msg/JointTrajectoryPoint.html). Position of each waypoint is passed through ```positions``` field. The first waypoint must also contain constraints for velocity and acceleration for that joint. These constraints can be passed through ```velocities``` and ```accelerations``` fields. The detailed call of this service with comments in code can be found in [examples/toppra\_trajectory\_call\_example](https://github.com/larics/topp_ros/blob/master/examples/topp_trajectory_call_example.py)
+To start the RViz tool, type:
+
+```sh
+cd frontier_exploration_3d/rviz
+rosrun rviz rviz -d cartographer_and_frontier.rviz
+```
+In the RViz, you can visualize /slam/map, which type is [nav\_msgs/OccupancyGrid](http://docs.ros.org/en/melodic/api/nav_msgs/html/msg/OccupancyGrid.html). The topic /slam/submap_cloud is [sensor\_msgs/PointCloud2](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/PointCloud2.html).
