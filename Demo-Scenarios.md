@@ -1,0 +1,1 @@
+To demonstrate the use of the frontier-based exploration planner, two differents simulation scenarios are presented - house and large scenarios. 
