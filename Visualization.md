@@ -1,4 +1,4 @@
-In order to visualize map, voxels and path, the ROS package RViz is used. To start the visualizer, type: 
+The ROS package RViz is used in order to visualize map, voxels and paths. To start the visualizer, type: 
 
 ```sh
 cd frontier_exploration_3d/rviz
