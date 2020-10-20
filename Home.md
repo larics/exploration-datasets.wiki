@@ -4,6 +4,7 @@
 
 ## Contents
 * [Installation Instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)
-* Visualization
+* [Visualization](https://github.com/larics/exploration-datasets/wiki/Visualization)
+
 * Demo Scenario
 * Parameters
