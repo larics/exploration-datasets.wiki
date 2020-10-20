@@ -1,0 +1,1 @@
+This package requires the installation of ROS, ideally Melodic (tested). Refer to the ROS tutorials for further information. 
