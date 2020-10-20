@@ -1,0 +1,1 @@
+The parameters used in the frontier-based exploration planner are located in frontier_exploration_3d/config with the extension .yaml. These parameters are devided into three groups: exploration, octomap and clustering.
