@@ -17,6 +17,6 @@ Furthermore, add another display of type TF to display the coordinate frame of t
 You can subscribe a display of type [Marker](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/Marker.html) or [MarkerArray](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/MarkerArray.html) to your path topic to get information about the planning process. 
 In the figure below you can see house environment in both Gazebo simulator and RViz. Frontier points are marked red, candidates (clustered points) are yellow while the best frontier voxel is marked pink. The UAV planned a path (green) to the best frontier voxel (target). OctoMap of the environment (/red/octomap_binary) is updated in each iteration.
 
-<a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/rviz_data.png" height="400" width="800">></a>
+<a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/rviz_data.png" height="400" width="800"></a>
 
 Alternatively you can add the displays by selecting Add->By Topic and then choose the correct topic.
