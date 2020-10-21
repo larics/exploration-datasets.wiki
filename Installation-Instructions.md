@@ -5,6 +5,7 @@ For SLAM installation instructions please refer to the [Cartographer SLAM](https
 
 # Installation
 
+Before you clone the repository, make sure that you have all necessary libraries:
 ```sh
 sudo apt-get install python-catkin-tools ros-<distro>-octomap-* libdblib 
 ``` 
