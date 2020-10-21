@@ -1,4 +1,4 @@
-During the unknown area exploration, the frontier-based planner publishes data on a number of topics. The ROS package RViz is used in order to visualize map, voxels (free and occupied) and paths. To start the visualizer, type: 
+During an unknown area exploration, the frontier-based planner publishes data on a number of topics. The ROS package RViz is used in order to visualize map, voxels (free and occupied) and paths. To start the visualizer, type: 
 
 ```sh
 cd frontier_exploration_3d/rviz
