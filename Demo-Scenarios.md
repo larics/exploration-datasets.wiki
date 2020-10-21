@@ -4,7 +4,7 @@ The haouse scenario refers to a 30x40x5m space. The vehicle starts from the mark
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/gazebo_house.png" height="250" width="300"></a>
 
 For the experiments we use model of the a model of the Kopterworx quadcopter. The quadcopter is equipped with a LiDAR sensor, whose maximum
-range is set to 20 m in simulations.
+range is set to 20m in simulations.
 
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/uav_performing.png" height="250" width="300"></a>
 
