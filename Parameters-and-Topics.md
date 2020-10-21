@@ -1,3 +1,5 @@
+# Parameters
+
 Parameters used in the frontier-based exploration planner are located in frontier_exploration_3d/config folder and defined in the .yaml files. Each scenario has its own .yaml file. 
 The parameters are devided into three groups: exploration, octomap and clustering.
 
@@ -23,8 +25,23 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 
 * ```resolution```: The OctoMap resolution (double)
 * ```octree_depth```: Max exploration depth of the OctoMap (int)
-* ```filename```: Filename for the OctoMap saving (string)
+* ```filename```: File name for the OctoMap saving (string)
 * ```file_path```: File path for the OctoMap saving (string)
 
 ### Clustering parameters
 * ```kernel_bandwidth```: A parameter inside mean-shift clustering algorithm, a higher bandwidth will result in fewer but larger clusters (double)
+
+# Topics
+
+In order to successfully launch frontier-based exploration, you need to remap topics in the frontier\_server.launch. 
+
+* ```cloud_in```: Input point cloud from LiDAR/camera (sensor\_msgs/PointCloud2](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/PointCloud2.html))
+* ```odometry```: Current UAV odometry
+* ```carrot_pose```: Current UAV reference 
+* ```point_reached```: Published when the UAV reaches a target point
+* ```octomap_volume```: Free, occupied, total and unmapped volumes for data analysis
+
+# Services
+
+* ```exploration/toggle```: Start exploration
+* ```exploration/save_octomap```: Save OctoMap with a desire ```filename``` at the desire location (```file_path```) 
