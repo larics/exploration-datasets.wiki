@@ -10,7 +10,7 @@ To install the necessary packages refer to the [installation guide](https://gith
 
 ## Contents
 * [Installation Instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)
-* [Parameters and Topics](https://github.com/larics/exploration-datasets/wiki/Parameters)
+* [Parameters and Topics](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics)
 * [Visualization](https://github.com/larics/exploration-datasets/wiki/Visualization)
 * [Demo Scenario](https://github.com/larics/exploration-datasets/wiki/Demo-Scenario)
 
