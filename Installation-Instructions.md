@@ -1,4 +1,7 @@
 This package requires the installation of ROS, ideally Melodic (tested). Refer to the ROS tutorials for further information. 
+Before the installation of frontier_exploration_3d, make sure that you have an appropriate UAV model, control, SLAM, path planning and navigation modules. 
+
+For SLAM installation instructions please refer to the [Cartographer SLAM](https://github.com/larics/exploration-datasets/wiki/Cartographer-SLAM).
 
 # Installation
 Clone the repository into a new ROS/Catkin workspace.
@@ -9,13 +12,13 @@ git clone https://github.com/larics/exploration-datasets.git
 git clone https://github.com/larics/mean_shift_clustering.git
 ```
 
-Add the following line to your .bashrc/.zshrc file: 
+Add the following lines to your .bashrc/.zshrc file: 
 
 ```sh
 export UAV_NAMESPACE=red
 export octomap_DIR=export octomap_DIR=~/catkin_ws/src/octomap-1.7.2/octomap/lib/cmake/octomap
 ```
-Notice that you are free to set another name for UAV_NAMESPACE.
+Notice that you are free to set UAV_NAMESPACE.
 
 Make sure that you have sourced bashrc/.zshrc file and then run:
 ```sh
@@ -24,7 +27,7 @@ catkin build frontier_exploration_3d
 
 # Starting the example:
 
-Make sure that you have sensor_msgs/PointCloud2 data from topic /cloud_in.
+. sensor_msgs/PointCloud2 data from topic /cloud_in.
 You need to remap this topic to your sensor data and provide a tf transform between the sensor data and the static map frame.
 You need a SLAM.
 
