@@ -17,3 +17,10 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 * ```k_gain```: Gain to scale exponential function in the information gain (double)
 * ```lambda```: Constant, small lambda means that motion is cheap and gives priority to the information gain (double) 
 * ```volume```: The total volume of the environment for exploration, used for publishing ```/red/octomap_volume``` topic (double)
+
+***
+### OctoMap parameters
+
+***
+
+### Clustering parameters
