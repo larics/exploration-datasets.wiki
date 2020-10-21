@@ -1,1 +1,19 @@
-The parameters used in the frontier-based exploration planner are located in frontier_exploration_3d/config with the extension .yaml. These parameters are devided into three groups: exploration, octomap and clustering.
+Parameters used in the frontier-based exploration planner are located in frontier_exploration_3d/config folder and defined in the .yaml files. Each scenario has its own .yaml file. 
+The parameters are devided into three groups: exploration, octomap and clustering.
+
+### Exploration parameters
+
+* ```global_frame```: Name of the global frame (string)
+* ```base_link_frame```: Name of the robot frame (string)
+* ```depth```: Exploration depth of the OctoMap, the max depth is fixed and set to 16 (int) 
+* ```radius```: If the candidate point is inside the radius of the previous visited points, the candidate is deleted from the candidate list (double)
+* ```bbx_minX```: Minimum x-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```bbx_manX```: Maximum x-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```bbx_minY```: Minimum y-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```bbx_maxY```: Maximum y-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```bbx_minZ```: Minimum z-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```bbx_maxZ```: Maximum z-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
+* ```box_lenght```: Length of one side of the cube inside which we calculate information gain (double)
+* ```k_gain```: Gain to scale exponential function in the information gain (double)
+* ```lambda```: Constant, small lambda means that motion is cheap and gives priority to the information gain (double) 
+* ```volume```: The total volume of the environment for exploration, used for publishing ```/red/octomap_volume``` topic (double)
