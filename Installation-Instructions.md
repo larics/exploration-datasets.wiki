@@ -24,7 +24,7 @@ Make sure that you have sourced bashrc/.zshrc file and then run:
 ```sh
 catkin build frontier_exploration_3d
 ``` 
-In order to launch a full simulation and close the loop, you need SLAM, path planning and navigation modules. Run Gazebo (with worlds proposed in [this](https://github.com/larics/exploration-datasets) repository), your UAV model, control, path planning and navigation.
+In order to launch a full simulation and close the loop, you need SLAM, path planning and navigation modules. Run Gazebo (with worlds proposed in [this](https://github.com/larics/exploration-datasets/tree/main/frontier_exploration_3d) repository), your UAV model, control, path planning and navigation.
 If you want to launch [Cartographer SLAM](https://github.com/larics/exploration-datasets/wiki/Cartographer-SLAM), type:
 
 ```sh
