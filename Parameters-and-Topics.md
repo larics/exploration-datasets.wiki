@@ -21,6 +21,10 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 ***
 ### OctoMap parameters
 
-***
+* ```resolution```: The OctoMap resolution (double)
+* ```octree_depth```: Max exploration depth of the OctoMap (int)
+* ```filename```: Filename for the OctoMap saving (string)
+* ```file_path```: File path for the OctoMap saving (string)
 
 ### Clustering parameters
+* ```kernel_bandwidth```: A parameter inside mean-shift clustering algorithm, a higher bandwidth will result in fewer but larger clusters (double)
