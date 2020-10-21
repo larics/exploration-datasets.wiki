@@ -35,7 +35,7 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 
 In order to successfully launch frontier-based exploration, you need to remap topics in the frontier\_server.launch. 
 
-* ```cloud_in```: Input point cloud from LiDAR/camera (sensor\_msgs/PointCloud2](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/PointCloud2.html))
+* ```cloud_in```: Input point cloud from LiDAR/camera ([sensor\_msgs/PointCloud2](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/PointCloud2.html))
 * ```odometry```: Current UAV odometry
 * ```carrot_pose```: Current UAV reference 
 * ```point_reached```: Published when the UAV reaches a target point
