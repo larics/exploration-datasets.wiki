@@ -12,7 +12,7 @@ To install the necessary packages refer to the [installation guide](https://gith
 * [Installation Instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)
 * [Parameters and Topics](https://github.com/larics/exploration-datasets/wiki/Parameters)
 * [Visualization](https://github.com/larics/exploration-datasets/wiki/Visualization)
-* [Demo Scenarios](https://github.com/larics/exploration-datasets/wiki/Demo-Scenarios)
+* [Demo Scenario](https://github.com/larics/exploration-datasets/wiki/Demo-Scenario)
 
 ## Launching the Exploration Planner in a Gazebo Simulation
  
@@ -28,7 +28,7 @@ roslaunch frontier_exploration_3d frontier_server.launch
 ```
 
 For the large scenario set config\_filename to kopterworx_exploration_sim_large_env.yaml.
-More information about the demo can be found on the [demo](https://github.com/larics/exploration-datasets/wiki/Demo-Scenarios) page.
+More information about the demo can be found on the [demo](https://github.com/larics/exploration-datasets/wiki/Demo-Scenario) page.
 
 ## Credits
 
