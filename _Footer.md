@@ -1,1 +1,1 @@
-Contact [Ana Batinovic](mailto:ana.batinovic@fer.hr) for any question or remark. 
+Contact details: [Ana Batinovic](mailto:ana.batinovic@fer.hr), [LARICS](https://larics.fer.hr/)
