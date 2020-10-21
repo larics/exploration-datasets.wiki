@@ -24,22 +24,15 @@ Make sure that you have sourced bashrc/.zshrc file and then run:
 ```sh
 catkin build frontier_exploration_3d
 ``` 
+In order to launch a full simulation and close the loop, you need SLAM, path planning and navigation modules. Run Gazebo (with worlds proposed in [this](https://github.com/larics/exploration-datasets) repository), your UAV model, control, path planning and navigation.
+If you want to launch [Cartographer SLAM](https://github.com/larics/exploration-datasets/wiki/Cartographer-SLAM), type:
 
-# Starting the example:
+```sh
+roslaunch frontier_exploration_3d 3D_cartographer.launch
+```
+Finally, set [parameters](https://github.com/larics/exploration-datasets/wiki/Parameters) and run following:
 
-. sensor_msgs/PointCloud2 data from topic /cloud_in.
-You need to remap this topic to your sensor data and provide a tf transform between the sensor data and the static map frame.
-You need a SLAM.
-
-For a simple example start following:
-1. ``roslaunch frontier_exploration_3d simple_environment.launch``
-2. ``roslaunch frontier_exploration_3d 3D_cartographer.launch``
-3. ``roslaunch frontier_exploration_3d frontier_server.launch``
-
-Use RViz to visualize uutput topics:
-
-1. /UAV_NAMESPACE/best_frontier_maker, type: Marker
-2. /UAV_NAMESPACE/occupied_cells_vis_array, type: MarkerArray
-3. /UAV_NAMESPACE/free_cells_vis_array, type: MarkerArray
-4. /UAV_NAMESPACE/frontier_cells_vis_array, type: MarkerArray
-5. /UAV_NAMESPACE/octomap_binary, type: Octomap
+```sh
+roslaunch frontier_exploration_3d frontier_server.launch
+```
+Now you can [visualize](https://github.com/larics/exploration-datasets/wiki/Visualization) exploration data in RViz.
