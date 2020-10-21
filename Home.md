@@ -30,7 +30,7 @@ roslaunch frontier_exploration_3d frontier_server.launch
 For the large scenario set config\_filename to kopterworx_exploration_sim_large_env.yaml.
 More information about the demo can be found on the [demo](https://github.com/larics/exploration-datasets/wiki/Demo-Scenarios) page.
 
-# Credits
+## Credits
 
 This algorithm was developed by [Ana Batinovic](mailto:ana.batinovic@fer.hr) 
 with the help and support of the members of the [LARICS](https://larics.fer.hr/).
