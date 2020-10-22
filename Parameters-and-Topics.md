@@ -36,12 +36,12 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 In order to successfully launch frontier-based exploration, you need to remap topics in the frontier\_server.launch. 
 
 * ```cloud_in```: Input point cloud from LiDAR/camera ([sensor\_msgs/PointCloud2](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/PointCloud2.html))
-* ```odometry```: Current UAV odometry
-* ```carrot_pose```: Current UAV reference 
-* ```point_reached```: Published when the UAV reaches a target point
-* ```octomap_volume```: Free, occupied, total and unmapped volumes for data analysis
+* ```odometry```: Current UAV odometry ([nav\_msgs/Odometry](http://docs.ros.org/en/melodic/api/nav_msgs/html/msg/Odometry.html))
+* ```carrot_pose```: Current UAV reference ([geometry\_msgs/PoseStamped](http://docs.ros.org/en/melodic/api/geometry_msgs/html/msg/PoseStamped.html))
+* ```point_reached```: Published when the UAV reaches a target point ([std\_msgs/Bool](http://docs.ros.org/en/melodic/api/std_msgs/html/msg/Bool.html))
+* ```octomap_volume```: Occupied, free, total and unmapped volumes for data analysis ([std\msgs/Float64MultiArray](http://docs.ros.org/en/melodic/api/std_msgs/html/msg/Float64MultiArray.html))
 
 # Services
 
-* ```exploration/toggle```: Start exploration
-* ```exploration/save_octomap```: Save OctoMap with a desire ```filename``` at the desire location (```file_path```) 
+* ```exploration/toggle```: Start exploration ([std\_srvs/SetBool](http://docs.ros.org/en/jade/api/std_srvs/html/srv/SetBool.html))
+* ```exploration/save_octomap```: Save OctoMap with a desire ```filename``` at the desire location (```file_path```) ([std\_srvs/Empty](http://docs.ros.org/en/jade/api/std_srvs/html/srv/Empty.html))
