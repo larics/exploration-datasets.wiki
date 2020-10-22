@@ -20,3 +20,19 @@ In the figure below you can see house environment in both Gazebo simulator and R
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/rviz_data.png" height="400" width="800"></a>
 
 Alternatively you can add the displays by selecting Add->By Topic and then choose the correct topic.
+
+If you want to display in RViz already generated OctoMap from [octomap folder](https://github.com/larics/exploration-datasets/tree/main/octomap) run **roscore** and in the another terminal type:
+
+```sh
+cd octomap/ && rosrun octomap_server octomap_server_node octomap.binvox.bt
+```
+
+Run rviz:
+
+```sh
+rosrun rviz rviz
+```
+
+Set fixed frame to ```map```.
+
+Add the display by selecting Add->By display type->octomap_rviz_plugins->OccupancyGrid and choose ```/octomap_binary``` topic.
