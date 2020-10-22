@@ -23,7 +23,7 @@ Add the following lines to your .bashrc/.zshrc file:
 
 ```sh
 export UAV_NAMESPACE=red
-export octomap_DIR=export octomap_DIR=~/catkin_ws/src/octomap-1.7.2/octomap/lib/cmake/octomap
+export octomap_DIR=~/catkin_ws/src/octomap-1.7.2/octomap/lib/cmake/octomap
 ```
 Notice that you are free to set UAV_NAMESPACE.
 
