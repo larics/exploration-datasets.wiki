@@ -1,6 +1,6 @@
 # Parameters
 
-Parameters used in the frontier-based exploration planner are located in frontier_exploration_3d/config folder and defined in the .yaml files. Each scenario has its own .yaml file. 
+Parameters used in the frontier-based exploration planner are located in **frontier_exploration_3d/config** folder and defined in the .yaml files. Each scenario has its own .yaml file. 
 The parameters are devided into three groups: exploration, octomap and clustering.
 
 ### Exploration parameters
