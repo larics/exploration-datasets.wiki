@@ -38,20 +38,4 @@ If you want to launch [Cartographer SLAM](https://github.com/larics/exploration-
 ```sh
 roslaunch frontier_exploration_3d 3D_cartographer.launch
 ```
-Finally, set [parameters](https://github.com/larics/exploration-datasets/wiki/Parameters) and run following:
-
-```sh
-roslaunch frontier_exploration_3d frontier_server.launch
-```
-In order to start exploration, call service:
-
-```sh
-rosservice call /red/exploration/toggle "data: true"
-```
-Now you can [visualize](https://github.com/larics/exploration-datasets/wiki/Visualization) exploration data in RViz.
-
-After the exploration, you can save the generated OctoMap:
-
-```sh
-rosservice call /red/exploration/save_octomap "{}"
-```
+Now you can launch the [exploration planner](https://github.com/larics/exploration-datasets/wiki/Launching-the-Exploration-Planner/).
