@@ -18,7 +18,7 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 * ```box_lenght```: Length of one side of the cube inside which we calculate information gain (double)
 * ```k_gain```: Constant, used to scale exponential function in the information gain (double)
 * ```lambda```: Constant, small lambda means that motion is cheap and gives priority to the information gain (double) 
-* ```volume```: The total volume of the environment for exploration, used for publishing ```/red/octomap_volume``` topic (double)
+* ```volume```: The total volume of the exploration environment, used for the ```/red/octomap_volume``` topic (double)
 
 ***
 ### OctoMap parameters
