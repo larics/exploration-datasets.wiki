@@ -43,4 +43,15 @@ Finally, set [parameters](https://github.com/larics/exploration-datasets/wiki/Pa
 ```sh
 roslaunch frontier_exploration_3d frontier_server.launch
 ```
+In order to start exploration, call service:
+
+```sh
+rosservice call /red/exploration/toggle "data: true"
+```
 Now you can [visualize](https://github.com/larics/exploration-datasets/wiki/Visualization) exploration data in RViz.
+
+After the exploration, you can save the generated OctoMap:
+
+```sh
+rosservice call /red/exploration/save_octomap "{}"
+```
