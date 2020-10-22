@@ -7,7 +7,7 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 
 * ```global_frame```: Name of the global frame (string)
 * ```base_link_frame```: Name of the robot frame (string)
-* ```depth```: The level at which clustering and best frontier selection is performed. A frontier detection level is fixed and set to 16 (int) 
+* ```depth```: The level at which clustering and best frontier selection is performed [1, 16]. A frontier detection level is fixed and set to 16 (int) 
 * ```radius```: If the candidate point is inside the radius of the previous visited points, the candidate is deleted from the candidate list (double)
 * ```bbx_minX```: Minimum x-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
 * ```bbx_manX```: Maximum x-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
@@ -24,7 +24,7 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 ### OctoMap parameters
 
 * ```resolution```: The OctoMap resolution (double)
-* ```octree_depth```: Max exploration depth of the OctoMap (int)
+* ```octree_depth```: Max exploration depth of the OctoMap, fixed and set to 16 (int)
 * ```filename```: File name for the OctoMap saving (string)
 * ```file_path```: File path for the OctoMap saving (string)
 
