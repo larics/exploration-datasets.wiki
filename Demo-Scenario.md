@@ -10,9 +10,11 @@ range is set to 20m in simulations.
 
 To run the demo scenario, make sure to follow the [installation instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions) and [launch the exploration planner](https://github.com/larics/exploration-datasets/wiki/Launching-the-Exploration-Planner).
 
-This launches the frontier-based exploration planner. You can display the exploration progress in RViz following the [visualization guid](https://github.com/ethz-asl/nbvplanner/wiki/Visualization). 
+You can display the exploration progress in RViz following the [visualization guid](https://github.com/ethz-asl/nbvplanner/wiki/Visualization). 
 
-For the house scenario, the voxel size at the lowest resolution level is 0.5m. For exploration we use level 15, that is, voxel size 1m and mean-shift bandwidth of 2. On this [page](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics) you will find an explanation of all the mentioned parameters. The exploration progess is shown in the figures below.
+For the house scenario, the OctoMap ```resolution``` is 0.5m. For exploration we use level 15 (```depth```), that is, voxel size 1m and mean-shift ```kernel_bandwidth``` is 2. For more information take a look at the [parameters](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics).
+
+The exploration progess is shown in the figures below.
 
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/house_exp_1.png" height="300" width="660"></a>
 
