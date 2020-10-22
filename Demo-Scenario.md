@@ -32,4 +32,4 @@ The exploration is considered complete when the entire environment is explored a
 
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/house_octomap.png" height="300" width="660"></a>
 
-If you want to visualize aready generated octomap check out [visualization page](https://github.com/larics/exploration-datasets/wiki/Visualization).
+If you want to visualize an already generated OctoMap, visit the [visualization page](https://github.com/larics/exploration-datasets/wiki/Visualization).
