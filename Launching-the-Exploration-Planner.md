@@ -5,7 +5,7 @@ Before you launch the house scenario (shown in [demo](https://github.com/larics/
 ```sh
 <arg name="config_filename" default="$(find frontier_exploration_3d)/config/kopterworx_exploration_sim_house.yaml"/>
 ```
-Finally, set [parameters](https://github.com/larics/exploration-datasets/wiki/Parameters) in **kopterworx_exploration_sim_house.yaml** and run following:
+Finally, set [parameters](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics) in **kopterworx_exploration_sim_house.yaml** and run following:
 
 ```sh
 roslaunch frontier_exploration_3d frontier_server.launch
