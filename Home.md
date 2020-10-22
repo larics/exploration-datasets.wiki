@@ -11,24 +11,9 @@ To install the necessary packages refer to the [installation guide](https://gith
 ## Contents
 * [Installation Instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)
 * [Parameters and Topics](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics)
+* [Launching the Exploration Planner](https://github.com/larics/exploration-datasets/wiki/Launching-the-Exploration-Planner)
 * [Visualization](https://github.com/larics/exploration-datasets/wiki/Visualization)
 * [Demo Scenario](https://github.com/larics/exploration-datasets/wiki/Demo-Scenario)
-
-## Launching the Exploration Planner in a Gazebo Simulation
- 
-To launch the house scenario for frontier-based exploration, set an appropriate .yaml file from config in the frontier\_server.launch. In this case:
-
-
-```sh
-<arg name="config_filename" default="$(find frontier_exploration_3d)/config/kopterworx_exploration_sim_house.yaml"/>
-```
-Then type:
-```sh
-roslaunch frontier_exploration_3d frontier_server.launch
-```
-
-For the large scenario set config\_filename to kopterworx_exploration_sim_large_env.yaml.
-More information about the demo can be found on the [demo](https://github.com/larics/exploration-datasets/wiki/Demo-Scenario) page.
 
 ## Credits
 
