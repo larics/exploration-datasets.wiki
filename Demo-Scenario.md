@@ -13,9 +13,9 @@ To run the demo scenario, make sure to follow the [installation instructions](ht
 ```sh
 roslaunch frontier_exploration_3d frontier_server.launch
 ```
-This launches the frontier-based explorationplanner. You can display the exploration progress in RViz following the [visualization guid](https://github.com/ethz-asl/nbvplanner/wiki/Visualization). 
+This launches the frontier-based exploration planner. You can display the exploration progress in RViz following the [visualization guid](https://github.com/ethz-asl/nbvplanner/wiki/Visualization). 
 
-For the house scenario, the voxel size at the lowest resolution level is 0.25m. For exploration we use level 14, that is, voxel size 1m and mean-shift bandwidth of 2. On this [page](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics) you will find an explanation of all the mentioned parameters. The exploration progess is shown in the figures below.
+For the house scenario, the voxel size at the lowest resolution level is 0.5m. For exploration we use level 15, that is, voxel size 1m and mean-shift bandwidth of 2. On this [page](https://github.com/larics/exploration-datasets/wiki/Parameters-and-Topics) you will find an explanation of all the mentioned parameters. The exploration progess is shown in the figures below.
 
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/house_exp_1.png" height="300" width="660"></a>
 
@@ -31,3 +31,5 @@ For the house scenario, the voxel size at the lowest resolution level is 0.25m. 
 The exploration is considered complete when the entire environment is explored and a complete map of the environment is created.
 
 <a href="url"><img src="https://github.com/larics/exploration-datasets/blob/main/figures/house_octomap.png" height="300" width="660"></a>
+
+If you want to visualize aready generated octomap check out [visualization page](https://github.com/larics/exploration-datasets/wiki/Visualization).
