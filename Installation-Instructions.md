@@ -33,7 +33,7 @@ Make sure that you have sourced bashrc/.zshrc file and that you build in Release
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
 catkin build
 ``` 
-In order to launch a full simulation and close the loop, you need SLAM, path planning and navigation modules. Run Gazebo (with the worlds in the [repository](https://github.com/larics/exploration-datasets/tree/main/frontier_exploration_3d)), your UAV model, control, path planning and navigation.
+In order to launch a full simulation and close the loop, you need SLAM, path planning and navigation modules. Run Gazebo (with the worlds in the [repository](https://github.com/larics/exploration-datasets/tree/main/frontier_exploration_3d)), your UAV model, controller, path planning and navigation.
 If you want to launch [Cartographer SLAM](https://github.com/larics/exploration-datasets/wiki/Cartographer-SLAM), type:
 
 ```sh
