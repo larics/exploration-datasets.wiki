@@ -16,7 +16,7 @@ The parameters are devided into three groups: exploration, octomap and clusterin
 * ```bbx_minZ```: Minimum z-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
 * ```bbx_maxZ```: Maximum z-coordinate value of the scenario in the  ```global_frame``` . This bounds the frontier detection and not the path planning (double)
 * ```box_lenght```: Length of one side of the cube inside which we calculate information gain (double)
-* ```k_gain```: Gain to scale exponential function in the information gain (double)
+* ```k_gain```: Constant, used to scale exponential function in the information gain (double)
 * ```lambda```: Constant, small lambda means that motion is cheap and gives priority to the information gain (double) 
 * ```volume```: The total volume of the environment for exploration, used for publishing ```/red/octomap_volume``` topic (double)
 
