@@ -1,0 +1,1 @@
+In order to launch the exploration planner in Gazebo simulator 
