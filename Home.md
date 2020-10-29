@@ -1,16 +1,8 @@
 # Exploration planner dataset 
-The frontier-based exploration planner is capable of autonomously exploring a previously unknown area, creating an occupancy grid map using [Cartographer SLAM](https://github.com/larics/exploration-datasets/wiki/Cartographer-SLAM) and generating an OctoMap. The planner does not require any prior knowledge of the environment, except for boundaries of the area to be explored. The planner may be applied to both indoor and outdoor environments.
+The frontier-based exploration planner is capable of autonomously exploring a previously unknown area, creating an occupancy grid map and generating an OctoMap. The planner does not require any prior knowledge of the environment, except for boundaries of the area to be explored. The planner may be applied to both indoor and outdoor environments.
 
-It ensures frontiers detection, clustering and selection of the best frontier (a new target point). In each iteration, map and OctoMap are updated. Frontiers are clustered and a new target point is selected only when the prevoius target is reached. 
-A robust frontier detection speeds up the exploration process, while a clustering algorithm ensures target evaluation in the real time. 
+In [exploration-datasets](https://github.com/larics/exploration-datasets) we provide already generated [OctoMap](https://github.com/larics/exploration-datasets/tree/main/octomap). Furthermore, you will find our recorded datasets in the [bags](https://github.com/larics/exploration-datasets/tree/main/bags) folder to verify the performace and efficiency of your exploration algorithms. 
 
-The best frontier point to be visited is determined by estimating the benefit of the information gathered by visiting a candidate frontier point. The exploration loop is closed with an autonomous navigation to the selected frontier point, using the map generated through the exploration for trajectory planning and localization. Furthermore, the planner maintains a occupancy map of the environment. This guarantees that paths are only planned within free space, while giving a notion on exploration progress.
+In order to visualize our generated OctoMap and execute .bag file, please refer to [Running Dataset](https://github.com/larics/exploration-datasets/wiki/Running-Dataset).
 
 To install the necessary packages refer to the [installation guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions). 
-
-[Installation Instructions](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)
-
-## Credits
-
-This algorithm was developed by [Ana Batinovic](mailto:ana.batinovic@fer.hr) 
-with the help and support of the members of the [LARICS](https://larics.fer.hr/).
