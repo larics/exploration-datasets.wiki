@@ -13,3 +13,5 @@ rosrun rviz rviz
 Set fixed frame to ```map```.
 
 Add the display by selecting Add->By display type->octomap_rviz_plugins->OccupancyGrid and choose ```/octomap_binary``` topic.
+For more information refer to [visualization](https://github.com/larics/uav_frontier_exploration_3d/wiki/Visualization).
+
