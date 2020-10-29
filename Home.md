@@ -5,4 +5,4 @@ In [exploration-datasets](https://github.com/larics/exploration-datasets) we pro
 
 In order to visualize our generated OctoMap and execute .bag file, please refer to [Running Dataset](https://github.com/larics/exploration-datasets/wiki/Running-Dataset).
 
-To install the necessary packages refer to the [installation guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions). 
+To install frontier-based planner and the necessary packages refer to the [uav_frontier_exploration_3d](https://github.com/larics/uav_frontier_exploration_3d) and [installation guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions). 
